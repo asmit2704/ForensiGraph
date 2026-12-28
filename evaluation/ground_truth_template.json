@@ -1,0 +1,16 @@
+{
+  "scenario_id": "scenario_001",
+  "dataset_version": "REPLACE_WITH_DATASET_SHA256",
+  "annotation_status": "UNREVIEWED_TEMPLATE",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "Which process created the observed registry keys?",
+      "expected_event_ids": [],
+      "expected_process_guids": [],
+      "expected_relationships": [],
+      "expected_techniques": [],
+      "notes": "Manually annotate from source telemetry before running benchmark. Empty arrays are not a claim that no events exist."
+    }
+  ]
+}

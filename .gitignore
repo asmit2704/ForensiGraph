@@ -1,0 +1,75 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Sensitive and generated data
+data/raw/
+data/private/
+
+# Secrets and local databases
+*.pem
+*.key
+
+# Historical versions and backups
+backups/
+ForensiGraph_API_DateTime_Fix/
+ForensiGraph_ArtifactClassification_Fix/
+ForensiGraph_Artifact_Classification_Patch_v2/
+ForensiGraph_MVP_Upgrade/
+ForensiGraph_Phases_4_5_QualityPatch/
+forensigraph_phases_1_3/
+
+# Out-of-scope modules
+llm/
+rag/
+
+# Private investigation output
+investigation_response.json
+
+# Local telemetry data
+data/raw/
+data/private/
+
+# Local Python environment
+.venv/
+
+# Deferred frontend
+frontend/
+
+# Data excluded pending sanitization
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated evaluation output
+evaluation/results/
+evaluation/reports/
+data/
+
+# Local environment
+.venv/

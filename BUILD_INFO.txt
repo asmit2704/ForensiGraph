@@ -1,0 +1,22 @@
+ForensiGraph Simplified MVP Upgrade
+
+Contents:
+- graph/event_model.py: pure Python JSONL validation and evidence-row preparation
+- graph/graph_builder.py: idempotent, dataset-scoped Neo4j ingestion
+- graph/investigation.py: read-only deterministic process/event investigation queries
+- api/main.py and api/schemas.py: small FastAPI/Swagger interface
+- tests/unit/test_event_model.py: event validation tests
+- scripts/*.bat: Windows CMD helper scripts
+- docs/: graph schema and interview explanation
+
+Validation performed in the build environment:
+- 8 unit tests passed
+- py_compile passed for all included Python runtime modules
+
+Not performed:
+- No connection to the user's live Neo4j instance
+- No writes to the user's Neo4j database
+- No execution of the user's Sysmon data through the ingestion pipeline
+- No live FastAPI request against the user's local services
+
+Install using README_MVP_UPGRADE.md. Existing .env, input data, Neo4j data, parser, normalization schema, and Neo4j client are not included or replaced.

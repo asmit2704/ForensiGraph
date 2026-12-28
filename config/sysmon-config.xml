@@ -1,0 +1,24 @@
+<Sysmon schemaversion="4.91">
+
+    <HashAlgorithms>SHA256</HashAlgorithms>
+
+    <EventFiltering>
+
+        <!-- Event ID 1: Process Creation -->
+        <ProcessCreate onmatch="exclude" />
+
+        <!-- Event ID 3: Network Connection -->
+        <NetworkConnect onmatch="exclude" />
+
+        <!-- Event ID 11: File Creation -->
+        <FileCreate onmatch="exclude" />
+
+        <!-- Event IDs 12-14: Registry Events -->
+        <RegistryEvent onmatch="exclude" />
+
+        <!-- Event ID 22: DNS Query -->
+        <DnsQuery onmatch="exclude" />
+
+    </EventFiltering>
+
+</Sysmon>
